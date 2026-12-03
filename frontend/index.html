@@ -4,17 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>WheelRate — Used Car Price Prediction</title>
-  <link rel="stylesheet" href="/styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
   <header class="header">
     <nav class="nav">
       <a href="/" class="nav-left">
         <svg class="brand-logo" viewBox="0 0 36 36" fill="none" aria-hidden="true">
-          <polygon points="18,2 32,10 32,26 18,34 4,26 4,10" fill="#eef6ff" stroke="#1e293b" stroke-width="2" />
-          <path d="M10 21l2.2-5.5A2 2 0 0 1 14 14.2h8a2 2 0 0 1 1.8 1.3L26 21v4h-2v-1.5H12V25h-2v-4z" fill="#0f766e" />
-          <circle cx="13" cy="20" r="1.4" fill="#fbbf24" />
-          <circle cx="23" cy="20" r="1.4" fill="#fbbf24" />
+          <rect x="3" y="3" width="30" height="30" rx="10" fill="#0f766e" />
+          <circle cx="18" cy="18" r="9" stroke="white" stroke-width="2.5" />
+          <circle cx="18" cy="18" r="3" fill="white" />
+          <path d="M18 9v6m0 6v3m-9-6h6m6 0h3" stroke="white" stroke-width="2" stroke-linecap="round" />
         </svg>
         <span class="brand-name">WheelRate</span>
         <span class="dataset-pill">OLX Pakistan listings · reference year 2020</span>
@@ -120,7 +120,7 @@
 
         <div class="result-meta-grid">
           <div class="meta-pill">
-            <span class="meta-label">Rough guide (± test MAE)</span>
+            <span class="meta-label">Estimated range</span>
             <strong id="result-range">—</strong>
           </div>
           <div class="meta-pill">
@@ -132,8 +132,6 @@
             <strong id="result-market">—</strong>
           </div>
         </div>
-
-        <p id="result-footnote" class="result-footnote"></p>
 
         <div class="result-actions">
           <button type="button" id="save-prediction-btn" class="save-link-btn">
@@ -149,7 +147,7 @@
     <div class="modal-backdrop" data-close-modal="insights-modal"></div>
     <div class="modal-card">
       <div class="modal-header">
-        <h3 id="insights-title">Model Performance & Lab 06 Comparison</h3>
+        <h3 id="insights-title">How the models compare</h3>
         <button type="button" class="modal-close" data-close-modal="insights-modal" aria-label="Close">&times;</button>
       </div>
       <div class="modal-body" id="insights-body">
@@ -170,6 +168,6 @@
     </div>
   </div>
 
-  <script src="/app.js?v=3"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>

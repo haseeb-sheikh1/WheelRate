@@ -36,7 +36,6 @@ const els = {
   resultRange: document.getElementById("result-range"),
   resultBaseline: document.getElementById("result-baseline"),
   resultMarket: document.getElementById("result-market"),
-  resultFootnote: document.getElementById("result-footnote"),
   saveBtn: document.getElementById("save-prediction-btn"),
   savedCount: document.getElementById("saved-count"),
   insightsModal: document.getElementById("insights-modal"),
@@ -347,13 +346,13 @@ function updateYearBoundsForSelection() {
   const model = els.model.value;
   const stats = brand && model ? state.options.model_stats?.[`${brand}||${model}`] : null;
   const minYear = stats?.min_year ?? state.options.year_min;
-  const maxYear = state.options.year_max;
+  const maxYear = stats?.max_year ?? state.options.year_max;
 
   els.year.min = String(minYear);
   els.year.max = String(maxYear);
   els.yearMinLabel.textContent = String(minYear);
   els.yearMaxLabel.textContent = String(maxYear);
-  els.yearRangeNote.textContent = stats ? `CSV min: ${stats.min_year}` : "";
+  els.yearRangeNote.textContent = stats ? "Years available in listings" : "";
 
   const currentYear = Number(els.year.value);
   if (Number.isNaN(currentYear) || currentYear < minYear) {
@@ -363,6 +362,32 @@ function updateYearBoundsForSelection() {
   }
 
   updateSlidersUI();
+}
+
+function updateCarOptions() {
+  const brand = els.brand.value, model = els.model.value;
+  const stats = brand && model ? state.options?.model_stats?.[`${brand}||${model}`] : null;
+  const fields = [
+    [els.fuel, "fuels", "Select Fuel Type", "default_fuel"],
+    [els.condition, "conditions", "Select Condition", "default_condition"],
+    [els.transactionType, "transaction_types", "Select Transaction Type", "default_transaction_type"],
+    [els.registeredCity, "registered_cities", "Select Registered City", "default_registered_city"],
+  ];
+  for (const [select, key, placeholder, defaultKey] of fields) {
+    const items = stats?.[key] || state.options[key];
+    const oldValue = select.value;
+    populateSelect(select, items, items.includes(oldValue) ? oldValue : (stats?.[defaultKey] || ""), placeholder);
+  }
+  const kmMin = stats?.km_min ?? state.options.km_min;
+  const kmMax = stats?.km_max ?? state.options.km_max;
+  els.kmsDriven.min = String(kmMin); els.kmsDriven.max = String(kmMax);
+  els.kmMinLabel.textContent = `${kmMin.toLocaleString()} km`;
+  els.kmMaxLabel.textContent = `${kmMax.toLocaleString()} km`;
+  if (Number(els.kmsDriven.value) < kmMin || Number(els.kmsDriven.value) > kmMax) {
+    els.kmsDriven.value = String(stats?.default_kms_driven ?? state.options.defaults.kms_driven);
+  }
+  if (stats) els.year.value = String(Math.max(stats.min_year, Math.min(stats.max_year, Number(els.year.value) || stats.default_year)));
+  updateYearBoundsForSelection(); updateSlidersUI();
 }
 
 function updateModelsForBrand(brand, selectedModel = null) {
@@ -377,7 +402,7 @@ function updateModelsForBrand(brand, selectedModel = null) {
   }
   els.model.disabled = false;
   populateSelect(els.model, models, selectedModel || "", "Select Model");
-  updateYearBoundsForSelection();
+  updateCarOptions();
 }
 
 function updateSlidersUI() {
@@ -422,25 +447,13 @@ function renderResult(data, payload) {
   els.resultHeadline.textContent = `Estimated Price: ${data.predicted_price_lakh.toFixed(2)} Lakh PKR`;
   els.resultPkr.textContent = `PKR ${data.predicted_price_pkr.toLocaleString()}`;
   els.resultRange.textContent = `${data.range_low_lakh.toFixed(2)} – ${data.range_high_lakh.toFixed(2)} Lakh`;
-  els.resultBaseline.textContent = "Multiple Linear Regression";
+  els.resultBaseline.textContent = "Multiple linear regression";
 
   if (data.market_stats) {
     els.resultMarket.textContent = `${data.market_stats.count} ads · Med ${data.market_stats.median_lakh}L`;
   } else {
     els.resultMarket.textContent = "No matching stats";
   }
-
-  const kmNote = data.kms_imputed
-    ? `KMs estimated from similar training listings (${data.km_k_used}k km)`
-    : `${data.km_k_used}k km`;
-  const clampNote =
-    data.raw_linear_price_lakh < 0.5
-      ? ` · Raw linear output: ${data.raw_linear_price_lakh.toFixed(2)} Lakh (clamped to 0.50 Lakh minimum)`
-      : "";
-  els.resultFootnote.textContent =
-    `${payload.year} ${payload.brand} ${payload.model} · ${kmNote} · Age = ${data.ref_year} − ${payload.year} = ${data.age_used} yrs` +
-    ` · Historical dataset estimate; not a current market quote. Range is a rough guide based on test-set average error, not a guarantee.` +
-    ` · Lab 06 slopes: b₀=${data.intercept_b0}, b_Age=${data.coef_age}, b_KM_k=${data.coef_km_k}${clampNote}`;
 
   els.saveBtn.textContent = "Save this prediction";
   els.saveBtn.disabled = false;
@@ -509,37 +522,25 @@ async function openInsightsModal() {
   try {
     const res = await fetch("/health");
     const data = await res.json();
-    const rowsHtml = data.model_comparison
-      .map((row) => {
-        const cls = row.model === data.best_model_name ? ' class="selected-row"' : "";
-        return `<tr${cls}>
-          <td>${escapeHtml(row.model)}${row.model === data.best_model_name ? " (Active)" : ""}</td>
-          <td>${row.mae_lakh.toFixed(3)}</td>
-          <td>${row.rmse_lakh.toFixed(3)}</td>
-          <td>${row.r2.toFixed(4)}</td>
-          <td>${row.negative_preds}</td>
-        </tr>`;
-      })
-      .join("");
+    const simple = data.model_comparison.find((row) => row.num_features === 1);
+    const multi = data.model_comparison.find((row) => row.model === data.best_model_name);
 
     els.insightsBody.innerHTML = `
       <p class="muted">
-        Trained on <strong>${data.train_rows.toLocaleString()}</strong> rows and evaluated on
-        <strong>${data.test_rows.toLocaleString()}</strong> test rows from the full CSV
-        (<strong>${data.feature_count}</strong> one-hot features, reference year <strong>${data.ref_year}</strong>).
+        Simple linear regression estimates price using the car’s age. Multiple linear regression also considers mileage, make, model, fuel, condition, sale type, and city.
       </p>
       <table class="metrics-table">
         <thead>
           <tr>
-            <th>Model</th>
-            <th>Test MAE (Lakh)</th>
-            <th>Test RMSE (Lakh)</th>
-            <th>Test R²</th>
-            <th>Neg Preds</th>
+            <th>Model</th><th>Average prediction error</th><th>Fit to observed prices</th>
           </tr>
         </thead>
-        <tbody>${rowsHtml}</tbody>
+        <tbody>
+          <tr><td>Simple linear regression</td><td>${simple.mae_lakh.toFixed(2)} lakh</td><td>${(simple.r2 * 100).toFixed(1)}%</td></tr>
+          <tr class="selected-row"><td>Multiple linear regression (used)</td><td>${multi.mae_lakh.toFixed(2)} lakh</td><td>${(multi.r2 * 100).toFixed(1)}%</td></tr>
+        </tbody>
       </table>
+      <p class="muted">A lower average error means predictions were closer to listed prices. A higher fit percentage means the model explains more of the price differences in the evaluation data.</p>
     `;
   } catch {
     els.insightsBody.innerHTML = '<p class="muted">Unable to load metrics from /health.</p>';
@@ -579,7 +580,7 @@ function bindEvents() {
   els.brand.addEventListener("change", () => updateModelsForBrand(els.brand.value));
   els.model.addEventListener("change", () => {
     clearError();
-    updateYearBoundsForSelection();
+    updateCarOptions();
   });
   els.year.addEventListener("input", () => {
     clearError();

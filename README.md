@@ -1,46 +1,35 @@
-# WheelRate — Pakistan Used Car Price Predictor
+# WheelRate
 
-Scales the **CS-3105 Lab 05 & Lab 06** regression workflow (`pakistan_used_cars_clean.csv`) into a deployable **FastAPI + HTML/CSS/JS** web application.
+WheelRate estimates used-car prices from historical Pakistan car listings. The website collects car details, sends them to a Python API, and displays a price estimate from a trained regression model.
 
-## Project Structure
+## Find your way around
 
-- `ml/features.py` — Shared Lab-06 feature engineering (`Age = 2020 - Year`, `KM_k`, `KMs_missing`, `pd.get_dummies(..., drop_first=True)` + `.reindex`).
-- `ml/train.py` — Loads all `20,484` rows from `pakistan_used_cars_clean.csv`, fits `Simple LinearRegression (Age only, Lab 05)` and `Multiple LinearRegression (All features, Lab 06)` on an 80/20 split, and saves the trained model + CSV-derived UI options into `ml/artifacts/`.
-- `api/main.py` & `api/schemas.py` — FastAPI REST API (`/health`, `/options`, `/predict`, `/docs`) + static frontend hosting.
-- `frontend/` — Clean HTML, CSS, and Vanilla JS UI.
-
-## Run Locally (100% Free)
-
-1. Train & save the model artifacts (already pre-generated in `ml/artifacts/`):
-   ```bash
-   python -m ml.train
-   ```
-2. Start the FastAPI server + Web UI:
-   ```bash
-   uvicorn api.main:app --reload
-   ```
-3. Open in your browser:
-   - Web UI: `http://127.0.0.1:8000`
-   - Interactive API Docs (Swagger): `http://127.0.0.1:8000/docs`
-
-## Verify the app before deployment
-
-After training the model, run the HTTP smoke checks:
-
-```bash
-python tests/verify_app.py
+```text
+WheelRate/
+├── data/       Past car listings used by the project
+├── docs/       Presentation guide and plain-English explanations
+├── frontend/   Website page, styling, and browser behavior
+├── api/        FastAPI routes and request/response rules
+├── ml/         Data preparation, model training, and saved artifacts
+├── tests/      App verification script
+├── Dockerfile  Container build and startup instructions
+└── README.md   This quick project map
 ```
 
-The checks exercise the real API routes and static UI files, compare dropdown options with the CSV, test valid predictions (including missing mileage), and confirm invalid requests return HTTP 422.
+## Explain it in this order
 
-## Deploy on Vercel Hobby
+1. Start with `data/`: these are the historical listings the model learns from.
+2. Show `ml/features.py`: it prepares car details in a consistent format.
+3. Show `ml/train.py`: it trains simple and multiple linear regression models and saves the model files in `ml/artifacts/`.
+4. Show `api/main.py`: it loads the saved model, validates submitted details, and returns estimates.
+5. Show `frontend/index.html`, `frontend/styles.css`, and `frontend/app.js`: the page, its appearance, and its interactions.
+6. Finish with `docs/PROJECT_GUIDE.md` for the full presentation walkthrough.
 
-This project is configured for Vercel's Python/FastAPI runtime. Hobby is Vercel's free plan for personal projects. The Python runtime is currently in beta; the included `.python-version` and pinned requirements keep the deployed model compatible with the saved training artifact.
+## Run locally
 
-1. Push the project to a GitHub repository.
-2. In Vercel, choose **Add New → Project** and import that repository.
-3. Select the **Hobby** plan. Do not start a Pro trial or enter a paid plan flow.
-4. Keep the framework preset as **FastAPI**. Leave Build Command and Output Directory at their defaults; `vercel.json` includes the frontend files and trained model files used by the app.
-5. Deploy. Check `/`, `/docs`, `/health`, and submit one prediction on the generated site.
+```bash
+python -m ml.train
+uvicorn api.main:app --reload
+```
 
-The account and plan screens can vary; if Vercel also asks for a card before enabling Hobby, stop there and do not enter payment details. The generated free deployment is for personal/non-commercial use and is subject to Vercel's Hobby usage limits. Saved estimates stay in each visitor's browser.
+Open `http://127.0.0.1:8000` for the website or `http://127.0.0.1:8000/docs` for the interactive API documentation.

@@ -28,7 +28,7 @@ if str(PROJECT_ROOT) not in sys.path:
 
 from ml.features import build_model_matrix
 
-CSV_PATH = PROJECT_ROOT / "pakistan_used_cars_clean.csv"
+CSV_PATH = PROJECT_ROOT / "data" / "pakistan_used_cars_clean.csv"
 ARTIFACTS_DIR = PROJECT_ROOT / "ml" / "artifacts"
 MODEL_PATH = ARTIFACTS_DIR / "car_price_model.joblib"
 OPTIONS_PATH = ARTIFACTS_DIR / "ui_options.json"
@@ -117,6 +117,18 @@ def build_ui_options(
             "median_lakh": round(float(grp["Price_lakh"].median()), 2),
             "min_year": int(grp["Year"].min()),
             "max_year": int(grp["Year"].max()),
+            "fuels": grp["Fuel"].value_counts().index.tolist(),
+            "conditions": grp["Condition"].value_counts().index.tolist(),
+            "transaction_types": grp["Transaction Type"].value_counts().index.tolist(),
+            "registered_cities": grp["Registered City"].value_counts().index.tolist(),
+            "km_min": int(grp["KMs Driven"].min()) if grp["KMs Driven"].notna().any() else int(df["KMs Driven"].min()),
+            "km_max": int(grp["KMs Driven"].max()) if grp["KMs Driven"].notna().any() else int(df["KMs Driven"].max()),
+            "default_fuel": str(grp["Fuel"].mode().iloc[0]),
+            "default_condition": str(grp["Condition"].mode().iloc[0]),
+            "default_transaction_type": str(grp["Transaction Type"].mode().iloc[0]),
+            "default_registered_city": str(grp["Registered City"].mode().iloc[0]),
+            "default_year": int(grp["Year"].median()),
+            "default_kms_driven": int(grp["KMs Driven"].median()) if grp["KMs Driven"].notna().any() else int(df["KMs Driven"].median()),
         }
         for (brand, model), grp in df.groupby(["Brand", "Model"])
     }

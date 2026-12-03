@@ -8,7 +8,7 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 # Copy project files
-COPY pakistan_used_cars_clean.csv .
+COPY data ./data
 COPY ml ./ml
 COPY api ./api
 COPY frontend ./frontend

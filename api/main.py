@@ -87,6 +87,8 @@ def _validate_request(req: PredictRequest, options: dict[str, Any]) -> None:
             status_code=422,
             detail=f"Minimum model year for '{req.brand} {req.model}' in CSV is {stats['min_year']}.",
         )
+    if stats and req.year > int(stats["max_year"]):
+        raise HTTPException(status_code=422, detail=f"Maximum model year for '{req.brand} {req.model}' in CSV is {stats['max_year']}.")
 
     category_checks = [
         (req.fuel, "fuels", "fuel type"),
@@ -95,7 +97,8 @@ def _validate_request(req: PredictRequest, options: dict[str, Any]) -> None:
         (req.registered_city, "registered_cities", "registered city"),
     ]
     for value, option_key, label in category_checks:
-        if value not in options[option_key]:
+        allowed = stats.get(option_key, options[option_key]) if stats else options[option_key]
+        if value not in allowed:
             raise HTTPException(status_code=422, detail=f"Unknown {label}: {value}")
 
 

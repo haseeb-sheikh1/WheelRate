@@ -16,7 +16,7 @@ from api.main import app
 
 
 def run_checks() -> None:
-    csv = pd.read_csv(PROJECT_ROOT / "pakistan_used_cars_clean.csv")
+    csv = pd.read_csv(PROJECT_ROOT / "data" / "pakistan_used_cars_clean.csv")
 
     with TestClient(app) as client:
         # Real HTTP route and static-file checks.

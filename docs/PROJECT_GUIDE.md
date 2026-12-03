@@ -33,7 +33,7 @@ The model is trained before the website starts. The API loads the saved model on
 
 | File or folder | Plain-English job |
 | --- | --- |
-| `pakistan_used_cars_clean.csv` | The table of past car listings used for learning and for populating the form. |
+| `data/pakistan_used_cars_clean.csv` | The table of past car listings used for learning and for populating the form. |
 | `ml/features.py` | The shared recipe for turning car details into the numbers and categories the model expects. Training and live predictions both use it. |
 | `ml/train.py` | Reads the listings, sets aside some rows to check the model, trains two models, measures them, and saves model files and form options. |
 | `ml/artifacts/car_price_model.joblib` | The saved trained models and supporting information. It is created by running training; it is not currently present in this checkout. |
