@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>WheelRate — Used Car Price Prediction</title>
-  <link rel="stylesheet" href="styles.css?v=5" />
+  <link rel="stylesheet" href="styles.css?v=6" />
 </head>
 <body>
   <header class="header">
@@ -114,31 +114,18 @@
       <div id="error-box" class="error-box hidden" role="alert"></div>
 
       <section id="prediction-result" class="prediction-result hidden" aria-live="polite">
-        <h2 id="result-headline" class="result-headline">Estimated Price: —</h2>
-        <p id="result-pkr" class="result-pkr"></p>
-
-        <div class="model-estimate-grid" aria-label="Compare model estimates">
-          <div class="model-estimate">
-            <span class="meta-label">Simple linear regression</span>
-            <strong id="result-simple">—</strong>
-            <span class="estimate-detail">Uses car age</span>
-          </div>
-          <div class="model-estimate model-estimate-primary">
-            <span class="meta-label">Multiple linear regression</span>
-            <strong id="result-multiple">—</strong>
-            <span class="estimate-detail">Uses age, mileage, and car details</span>
-          </div>
+        <div class="result-vehicle-block">
+          <span class="result-kicker">YOUR ESTIMATE FOR</span>
+          <h2 id="result-vehicle" class="result-vehicle">—</h2>
         </div>
-
-        <div class="result-meta-grid">
-          <div class="meta-pill">
-            <span class="meta-label">Estimated range</span>
-            <strong id="result-range">—</strong>
-          </div>
-          <div class="meta-pill">
-            <span class="meta-label">Dataset Reference</span>
-            <strong id="result-market">—</strong>
-          </div>
+        <div class="result-price-block">
+          <span class="result-kicker">ESTIMATED PRICE</span>
+          <strong id="result-headline" class="result-headline">—</strong>
+          <span id="result-pkr" class="result-pkr"></span>
+        </div>
+        <div class="result-range-card">
+          <span class="meta-label">Estimated price range</span>
+          <strong id="result-range">—</strong>
         </div>
 
         <div class="result-actions">
@@ -176,6 +163,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=5"></script>
+  <script src="app.js?v=6"></script>
 </body>
 </html>
