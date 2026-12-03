@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WheelRate — Used Car Price Prediction</title>
+  <link rel="stylesheet" href="/styles.css?v=3" />
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a href="/" class="nav-left">
+        <svg class="brand-logo" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <polygon points="18,2 32,10 32,26 18,34 4,26 4,10" fill="#eef6ff" stroke="#1e293b" stroke-width="2" />
+          <path d="M10 21l2.2-5.5A2 2 0 0 1 14 14.2h8a2 2 0 0 1 1.8 1.3L26 21v4h-2v-1.5H12V25h-2v-4z" fill="#0f766e" />
+          <circle cx="13" cy="20" r="1.4" fill="#fbbf24" />
+          <circle cx="23" cy="20" r="1.4" fill="#fbbf24" />
+        </svg>
+        <span class="brand-name">WheelRate</span>
+        <span class="dataset-pill">OLX Pakistan listings · reference year 2020</span>
+      </a>
+
+      <div class="nav-right">
+        <button type="button" class="nav-link" id="open-insights-btn">Model Insights</button>
+        <button type="button" class="nav-link" id="open-saved-btn">Saved (<span id="saved-count">0</span>)</button>
+        <a href="/docs" target="_blank" rel="noopener noreferrer" class="nav-link">API Docs</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main">
+    <div class="prediction-container">
+      <h1 class="page-title">Car Price Prediction</h1>
+        <p id="page-subtitle" class="prediction-subtitle">
+        Enter your vehicle details for an estimate based on the historical CSV listings (reference year 2020)
+      </p>
+
+      <div id="loading-banner" class="loading-banner">
+        <span class="spinner" aria-hidden="true"></span>
+        <span>Loading car data from API...</span>
+      </div>
+
+      <form id="predict-form" class="form-grid hidden" novalidate>
+        <div class="form-group">
+          <label for="brand">BRAND</label>
+          <select id="brand" name="brand" required>
+            <option value="">Select Brand</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="model">MODEL</label>
+          <select id="model" name="model" required disabled>
+            <option value="">Select Brand first</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="fuel">FUEL TYPE</label>
+          <select id="fuel" name="fuel" required></select>
+        </div>
+
+        <div class="form-group">
+          <label for="condition">CONDITION</label>
+          <select id="condition" name="condition" required></select>
+        </div>
+
+        <div class="form-group">
+          <label for="transaction_type">TRANSACTION TYPE</label>
+          <select id="transaction_type" name="transaction_type" required></select>
+        </div>
+
+        <div class="form-group">
+          <label for="registered_city">REGISTERED CITY</label>
+          <select id="registered_city" name="registered_city" required></select>
+        </div>
+
+        <div class="form-group range-group">
+          <div class="range-display">
+            <label for="year">MODEL YEAR</label>
+            <span id="year-value" class="range-val">—</span>
+          </div>
+          <input type="range" id="year" name="year" step="1" />
+          <div class="range-bounds">
+            <span id="year-min-label">—</span>
+            <span id="year-range-note" class="range-note"></span>
+            <span id="year-max-label">—</span>
+          </div>
+        </div>
+
+        <div class="form-group range-group">
+          <div class="range-display">
+            <label for="kms_driven">KMS DRIVEN</label>
+            <span id="kms-value" class="range-val">—</span>
+          </div>
+          <input type="range" id="kms_driven" name="kms_driven" step="100" />
+          <div class="range-bounds">
+            <span id="km-min-label">—</span>
+            <span id="km-max-label">—</span>
+          </div>
+        </div>
+
+        <div class="form-group checkbox-cell">
+          <label class="checkbox-group" for="kms_unknown">
+            <input type="checkbox" id="kms_unknown" name="kms_unknown" />
+            <span>KMs Not Listed (Missing in CSV)</span>
+          </label>
+        </div>
+
+        <button type="submit" id="predict-btn" class="predict-button">
+          Predict Price
+        </button>
+      </form>
+
+      <div id="error-box" class="error-box hidden" role="alert"></div>
+
+      <section id="prediction-result" class="prediction-result hidden" aria-live="polite">
+        <h2 id="result-headline" class="result-headline">Estimated Price: —</h2>
+        <p id="result-pkr" class="result-pkr"></p>
+
+        <div class="result-meta-grid">
+          <div class="meta-pill">
+            <span class="meta-label">Rough guide (± test MAE)</span>
+            <strong id="result-range">—</strong>
+          </div>
+          <div class="meta-pill">
+            <span class="meta-label">Algorithm</span>
+            <strong id="result-baseline">Multiple Linear Regression</strong>
+          </div>
+          <div class="meta-pill">
+            <span class="meta-label">Dataset Reference</span>
+            <strong id="result-market">—</strong>
+          </div>
+        </div>
+
+        <p id="result-footnote" class="result-footnote"></p>
+
+        <div class="result-actions">
+          <button type="button" id="save-prediction-btn" class="save-link-btn">
+            Save this prediction
+          </button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Model Insights Modal -->
+  <div id="insights-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="insights-title">
+    <div class="modal-backdrop" data-close-modal="insights-modal"></div>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="insights-title">Model Performance & Lab 06 Comparison</h3>
+        <button type="button" class="modal-close" data-close-modal="insights-modal" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body" id="insights-body">
+        <p class="muted">Loading model metrics...</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Saved Estimates Modal -->
+  <div id="saved-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="saved-title">
+    <div class="modal-backdrop" data-close-modal="saved-modal"></div>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="saved-title">Saved Estimates</h3>
+        <button type="button" class="modal-close" data-close-modal="saved-modal" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body" id="saved-body"></div>
+    </div>
+  </div>
+
+  <script src="/app.js?v=3"></script>
+</body>
+</html>

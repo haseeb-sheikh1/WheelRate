@@ -1,0 +1,2474 @@
+{
+  "ref_year": 2020,
+  "year_min": 1915,
+  "year_max": 2020,
+  "km_min": 100,
+  "km_max": 1000000,
+  "defaults": {
+    "fuel": "Petrol",
+    "condition": "Used",
+    "transaction_type": "Cash",
+    "registered_city": "Karachi",
+    "year": 2008,
+    "kms_driven": 75000
+  },
+  "brands": [
+    "Audi",
+    "BMW",
+    "Changan",
+    "Chevrolet",
+    "Classic & Antiques",
+    "Daewoo",
+    "Daihatsu",
+    "FAW",
+    "Honda",
+    "Hyundai",
+    "KIA",
+    "Land Rover",
+    "Lexus",
+    "Mazda",
+    "Mercedes",
+    "Mitsubishi",
+    "Nissan",
+    "Other Brands",
+    "Porsche",
+    "Range Rover",
+    "Subaru",
+    "Suzuki",
+    "Toyota"
+  ],
+  "brand_models": {
+    "Audi": [
+      "A1",
+      "A3",
+      "A4",
+      "A5",
+      "A6",
+      "Other",
+      "Q7"
+    ],
+    "BMW": [
+      "2 Series",
+      "3 Series",
+      "5 Series",
+      "6 Series",
+      "7 Series",
+      "Other",
+      "X1",
+      "X5 Series",
+      "i8"
+    ],
+    "Changan": [
+      "Chitral",
+      "Gilgit",
+      "Kalam",
+      "Other"
+    ],
+    "Chevrolet": [
+      "Cruze",
+      "Exclusive",
+      "Joy",
+      "Matiz",
+      "Optra",
+      "Other",
+      "Silverado",
+      "Spark",
+      "Van"
+    ],
+    "Classic & Antiques": [
+      "Other"
+    ],
+    "Daewoo": [
+      "Cielo",
+      "Other",
+      "Racer"
+    ],
+    "Daihatsu": [
+      "Atrai Wagon",
+      "Bego",
+      "Boon",
+      "Cast",
+      "Charade",
+      "Charmant",
+      "Copen",
+      "Cuore",
+      "Esse",
+      "Gran",
+      "Hijet",
+      "Mira",
+      "Mira Cocoa",
+      "Move",
+      "Other",
+      "Rocky",
+      "Sirion",
+      "Sonica",
+      "Tanto",
+      "Terios Kid",
+      "Wake"
+    ],
+    "FAW": [
+      "Carrier",
+      "Other",
+      "Sirius",
+      "V2",
+      "X-PV"
+    ],
+    "Honda": [
+      "Accord",
+      "Acty",
+      "Acura",
+      "Airwave",
+      "BR-V",
+      "Beat",
+      "CR-V",
+      "CR-Z",
+      "City Aspire",
+      "City IDSI",
+      "City IVTEC",
+      "City Vario",
+      "Civic EXi",
+      "Civic Hybrid",
+      "Civic Prosmetic",
+      "Civic VTi",
+      "Civic VTi Oriel",
+      "Civic VTi Oriel Prosmatec",
+      "Cross Road",
+      "Fit",
+      "Freed",
+      "Grace Hybrid",
+      "HR-V",
+      "Insight",
+      "Jade Hybrid",
+      "Life",
+      "N Box",
+      "N One",
+      "N Wgn",
+      "Other",
+      "S660",
+      "Spike",
+      "Stream",
+      "Thats",
+      "Vamos",
+      "Vezel",
+      "Zest",
+      "Zest Spark"
+    ],
+    "Hyundai": [
+      "Accent",
+      "Elantra",
+      "Excel",
+      "Other",
+      "Santro",
+      "Shehzore",
+      "Sonata"
+    ],
+    "KIA": [
+      "Classic",
+      "Other",
+      "Pride",
+      "Spectra",
+      "Sportage"
+    ],
+    "Land Rover": [
+      "Other"
+    ],
+    "Lexus": [
+      "CT200h",
+      "Gx Series",
+      "Is Series",
+      "LX Series",
+      "Other",
+      "RX Series"
+    ],
+    "Mazda": [
+      "323",
+      "626",
+      "808",
+      "929",
+      "Axela",
+      "Azwagon",
+      "B2200",
+      "Carol",
+      "Carol Eco",
+      "Demio",
+      "Familia Van",
+      "Flair",
+      "Flair Wagon",
+      "Luce",
+      "Other",
+      "RX8",
+      "Scrum",
+      "Scrum Wagon"
+    ],
+    "Mercedes": [
+      "200 D",
+      "240 Gd",
+      "250 D",
+      "A Class",
+      "C Class",
+      "CLK Class",
+      "D Series",
+      "E Class",
+      "Other",
+      "S Class",
+      "Smart"
+    ],
+    "Mitsubishi": [
+      "Carisma",
+      "Colt",
+      "EK Custom",
+      "EK Space Custom",
+      "Ek Sport",
+      "Ek Wagon",
+      "Galant",
+      "I",
+      "I Mivec",
+      "L200",
+      "L300",
+      "Lancer",
+      "Lancer Evolution",
+      "Minica",
+      "Minicab Bravo",
+      "Mirage",
+      "Other",
+      "Pajero",
+      "Pajero Mini",
+      "Rvr",
+      "Shogun",
+      "Toppo"
+    ],
+    "Nissan": [
+      "120 Y",
+      "350Z",
+      "AD Van",
+      "Blue Bird",
+      "Bluebird Sylphy",
+      "Clipper",
+      "Dayz",
+      "Dayz Highway Star",
+      "Figaro",
+      "Infinity",
+      "Juke",
+      "Kix",
+      "March",
+      "Moco",
+      "Murrano",
+      "Note",
+      "Other",
+      "Otti",
+      "Patrol",
+      "Pickup",
+      "Pino",
+      "President",
+      "Pulsar",
+      "Qashqai",
+      "Roox",
+      "Safari",
+      "Sunny",
+      "Sylphy",
+      "Tiida",
+      "Vanette",
+      "Wingroad",
+      "X Trail"
+    ],
+    "Other Brands": [
+      "Other",
+      "cars-other-23",
+      "cars-other-37",
+      "cars-other-5",
+      "cars-other-7"
+    ],
+    "Porsche": [
+      "Cayenne"
+    ],
+    "Range Rover": [
+      "Hse 4.6",
+      "Other",
+      "Sport",
+      "Vogue"
+    ],
+    "Subaru": [
+      "Other"
+    ],
+    "Suzuki": [
+      "APV",
+      "Alto",
+      "Alto Lapin",
+      "Baleno",
+      "Bolan",
+      "Cappuccino",
+      "Carry",
+      "Cervo",
+      "Ciaz",
+      "Cultus VX",
+      "Cultus VXL",
+      "Cultus VXR",
+      "Escudo",
+      "Every",
+      "Every Wagon",
+      "FX",
+      "Hustler",
+      "Ignis",
+      "Jimny",
+      "Jimny Sierra",
+      "Kei",
+      "Khyber",
+      "Kizashi",
+      "Liana",
+      "MR Wagon",
+      "Margalla",
+      "Mega Carry Xtra",
+      "Mehran VX",
+      "Mehran VXR",
+      "Other",
+      "Palette",
+      "Palette Sw",
+      "Potohar",
+      "Ravi",
+      "Solio",
+      "Spacia",
+      "Swift",
+      "Sx4",
+      "Vitara",
+      "Wagon R",
+      "Wagon R Stingray",
+      "cars-suzuki-86"
+    ],
+    "Toyota": [
+      "86",
+      "Allion",
+      "Alphard Hybrid",
+      "Aqua",
+      "Auris",
+      "Avanza",
+      "Aygo",
+      "B B",
+      "Belta",
+      "C-HR",
+      "Cami",
+      "Camry",
+      "Celica",
+      "Coaster",
+      "Corolla 2.0 D",
+      "Corolla Altis",
+      "Corolla Assista",
+      "Corolla Axio",
+      "Corolla Fielder",
+      "Corolla GLI",
+      "Corolla XE",
+      "Corolla XLI",
+      "Corona",
+      "Cressida",
+      "Crown",
+      "Duet",
+      "Echo",
+      "Estima",
+      "Fj Cruiser",
+      "Fortuner",
+      "Harrier",
+      "Hiace",
+      "Hilux",
+      "ISIS",
+      "IST",
+      "Land Cruiser",
+      "Lite Ace",
+      "Lucida",
+      "MR2",
+      "Mark II",
+      "Mark X",
+      "Noah",
+      "Other",
+      "Passo",
+      "Pickup",
+      "Pixis Epoch",
+      "Platz",
+      "Porte",
+      "Prado",
+      "Premio",
+      "Previa",
+      "Prius",
+      "Prius Alpha",
+      "Probox",
+      "Ractis",
+      "Raum",
+      "Rav4",
+      "Rush",
+      "Sera",
+      "Sienta",
+      "Sprinter",
+      "Starlet",
+      "Succeed",
+      "Supra",
+      "Surf",
+      "Town Ace",
+      "Toyo Ace",
+      "Tundra",
+      "Van",
+      "Verossa",
+      "Vitz",
+      "Wish",
+      "Yaris",
+      "iQ"
+    ]
+  },
+  "fuels": [
+    "Petrol",
+    "CNG",
+    "Hybrid",
+    "Diesel",
+    "LPG"
+  ],
+  "conditions": [
+    "Used",
+    "New"
+  ],
+  "transaction_types": [
+    "Cash",
+    "Installment/Leasing"
+  ],
+  "registered_cities": [
+    "Karachi",
+    "Unknown",
+    "Lahore",
+    "Islamabad",
+    "Rawalpindi",
+    "Multan",
+    "Faisalabad",
+    "Peshawar",
+    "Sialkot",
+    "Bahawalpur",
+    "Gujranwala",
+    "Hyderabad",
+    "Rahimyar Khan",
+    "Sargodha",
+    "Quetta",
+    "Abbottabad",
+    "Gujrat",
+    "Karak",
+    "Kasur",
+    "Sukkur",
+    "Lasbela",
+    "Khanewal",
+    "Mardan",
+    "Attock",
+    "Ali Masjid",
+    "Bela",
+    "Sahiwal",
+    "Jhelum",
+    "Nowshera",
+    "Bagh",
+    "Bahawalnagar",
+    "Askoley",
+    "Khanpur",
+    "Pakpattan",
+    "Badin",
+    "Khushab",
+    "Vehari",
+    "Khairpur",
+    "Nawabshah",
+    "Mirpur",
+    "Okara",
+    "Larkana",
+    "Bhimber",
+    "Dera Ghazi Khan",
+    "Khaplu",
+    "Tank",
+    "Chilas",
+    "Chitral",
+    "Kandhura",
+    "Chiniot",
+    "Haripur",
+    "Kohat",
+    "Burewala",
+    "Mandi Bahauddin",
+    "Muzaffargarh",
+    "Wah",
+    "Sheikh\u00fcpura",
+    "Dera Ismail Khan",
+    "Swat",
+    "Swabi",
+    "Muzaffarabad"
+  ],
+  "model_stats": {
+    "Audi||A1": {
+      "count": 3,
+      "median_lakh": 8.75,
+      "min_year": 2005,
+      "max_year": 2018
+    },
+    "Audi||A3": {
+      "count": 3,
+      "median_lakh": 5.0,
+      "min_year": 2007,
+      "max_year": 2018
+    },
+    "Audi||A4": {
+      "count": 3,
+      "median_lakh": 46.0,
+      "min_year": 2006,
+      "max_year": 2014
+    },
+    "Audi||A5": {
+      "count": 2,
+      "median_lakh": 11.5,
+      "min_year": 2016,
+      "max_year": 2018
+    },
+    "Audi||A6": {
+      "count": 1,
+      "median_lakh": 135.0,
+      "min_year": 2012,
+      "max_year": 2012
+    },
+    "Audi||Other": {
+      "count": 3,
+      "median_lakh": 13.0,
+      "min_year": 1992,
+      "max_year": 2015
+    },
+    "Audi||Q7": {
+      "count": 2,
+      "median_lakh": 55.5,
+      "min_year": 2008,
+      "max_year": 2013
+    },
+    "BMW||2 Series": {
+      "count": 2,
+      "median_lakh": 2.77,
+      "min_year": 1965,
+      "max_year": 2005
+    },
+    "BMW||3 Series": {
+      "count": 9,
+      "median_lakh": 7.5,
+      "min_year": 1981,
+      "max_year": 2000
+    },
+    "BMW||5 Series": {
+      "count": 6,
+      "median_lakh": 21.5,
+      "min_year": 1990,
+      "max_year": 2018
+    },
+    "BMW||6 Series": {
+      "count": 1,
+      "median_lakh": 9.0,
+      "min_year": 1992,
+      "max_year": 1992
+    },
+    "BMW||7 Series": {
+      "count": 4,
+      "median_lakh": 25.0,
+      "min_year": 2003,
+      "max_year": 2018
+    },
+    "BMW||Other": {
+      "count": 3,
+      "median_lakh": 20.0,
+      "min_year": 2007,
+      "max_year": 2015
+    },
+    "BMW||X1": {
+      "count": 1,
+      "median_lakh": 59.5,
+      "min_year": 2017,
+      "max_year": 2017
+    },
+    "BMW||X5 Series": {
+      "count": 1,
+      "median_lakh": 25.0,
+      "min_year": 2003,
+      "max_year": 2003
+    },
+    "BMW||i8": {
+      "count": 1,
+      "median_lakh": 30.0,
+      "min_year": 2016,
+      "max_year": 2016
+    },
+    "Changan||Chitral": {
+      "count": 2,
+      "median_lakh": 4.1,
+      "min_year": 2006,
+      "max_year": 2007
+    },
+    "Changan||Gilgit": {
+      "count": 2,
+      "median_lakh": 3.95,
+      "min_year": 2006,
+      "max_year": 2009
+    },
+    "Changan||Kalam": {
+      "count": 1,
+      "median_lakh": 4.8,
+      "min_year": 2009,
+      "max_year": 2009
+    },
+    "Changan||Other": {
+      "count": 2,
+      "median_lakh": 2.95,
+      "min_year": 2004,
+      "max_year": 2006
+    },
+    "Chevrolet||Cruze": {
+      "count": 1,
+      "median_lakh": 4.0,
+      "min_year": 2010,
+      "max_year": 2010
+    },
+    "Chevrolet||Exclusive": {
+      "count": 12,
+      "median_lakh": 3.5,
+      "min_year": 2003,
+      "max_year": 2007
+    },
+    "Chevrolet||Joy": {
+      "count": 11,
+      "median_lakh": 4.1,
+      "min_year": 2004,
+      "max_year": 2009
+    },
+    "Chevrolet||Matiz": {
+      "count": 4,
+      "median_lakh": 3.52,
+      "min_year": 2005,
+      "max_year": 2009
+    },
+    "Chevrolet||Optra": {
+      "count": 2,
+      "median_lakh": 4.1,
+      "min_year": 2005,
+      "max_year": 2010
+    },
+    "Chevrolet||Other": {
+      "count": 11,
+      "median_lakh": 3.05,
+      "min_year": 2003,
+      "max_year": 2007
+    },
+    "Chevrolet||Silverado": {
+      "count": 1,
+      "median_lakh": 17.0,
+      "min_year": 2015,
+      "max_year": 2015
+    },
+    "Chevrolet||Spark": {
+      "count": 3,
+      "median_lakh": 3.0,
+      "min_year": 2016,
+      "max_year": 2018
+    },
+    "Chevrolet||Van": {
+      "count": 1,
+      "median_lakh": 5.0,
+      "min_year": 2018,
+      "max_year": 2018
+    },
+    "Classic & Antiques||Other": {
+      "count": 13,
+      "median_lakh": 4.5,
+      "min_year": 1943,
+      "max_year": 2007
+    },
+    "Daewoo||Cielo": {
+      "count": 4,
+      "median_lakh": 2.67,
+      "min_year": 1995,
+      "max_year": 2018
+    },
+    "Daewoo||Other": {
+      "count": 5,
+      "median_lakh": 2.6,
+      "min_year": 1993,
+      "max_year": 2014
+    },
+    "Daewoo||Racer": {
+      "count": 53,
+      "median_lakh": 2.1,
+      "min_year": 1992,
+      "max_year": 2001
+    },
+    "Daihatsu||Atrai Wagon": {
+      "count": 59,
+      "median_lakh": 7.5,
+      "min_year": 1982,
+      "max_year": 2018
+    },
+    "Daihatsu||Bego": {
+      "count": 1,
+      "median_lakh": 1.7,
+      "min_year": 1983,
+      "max_year": 1983
+    },
+    "Daihatsu||Boon": {
+      "count": 17,
+      "median_lakh": 10.9,
+      "min_year": 2006,
+      "max_year": 2017
+    },
+    "Daihatsu||Cast": {
+      "count": 29,
+      "median_lakh": 14.0,
+      "min_year": 2008,
+      "max_year": 2018
+    },
+    "Daihatsu||Charade": {
+      "count": 484,
+      "median_lakh": 1.77,
+      "min_year": 1979,
+      "max_year": 2018
+    },
+    "Daihatsu||Charmant": {
+      "count": 3,
+      "median_lakh": 3.0,
+      "min_year": 1984,
+      "max_year": 1985
+    },
+    "Daihatsu||Copen": {
+      "count": 8,
+      "median_lakh": 16.5,
+      "min_year": 2009,
+      "max_year": 2017
+    },
+    "Daihatsu||Cuore": {
+      "count": 487,
+      "median_lakh": 4.95,
+      "min_year": 1983,
+      "max_year": 2018
+    },
+    "Daihatsu||Esse": {
+      "count": 21,
+      "median_lakh": 7.5,
+      "min_year": 2007,
+      "max_year": 2014
+    },
+    "Daihatsu||Gran": {
+      "count": 1,
+      "median_lakh": 2.2,
+      "min_year": 1998,
+      "max_year": 1998
+    },
+    "Daihatsu||Hijet": {
+      "count": 333,
+      "median_lakh": 8.5,
+      "min_year": 2001,
+      "max_year": 2018
+    },
+    "Daihatsu||Mira": {
+      "count": 554,
+      "median_lakh": 11.0,
+      "min_year": 1993,
+      "max_year": 2018
+    },
+    "Daihatsu||Mira Cocoa": {
+      "count": 6,
+      "median_lakh": 8.62,
+      "min_year": 2006,
+      "max_year": 2016
+    },
+    "Daihatsu||Move": {
+      "count": 131,
+      "median_lakh": 11.1,
+      "min_year": 2006,
+      "max_year": 2018
+    },
+    "Daihatsu||Other": {
+      "count": 45,
+      "median_lakh": 2.4,
+      "min_year": 1970,
+      "max_year": 2018
+    },
+    "Daihatsu||Rocky": {
+      "count": 3,
+      "median_lakh": 6.0,
+      "min_year": 1985,
+      "max_year": 1995
+    },
+    "Daihatsu||Sirion": {
+      "count": 2,
+      "median_lakh": 5.3,
+      "min_year": 2007,
+      "max_year": 2018
+    },
+    "Daihatsu||Sonica": {
+      "count": 4,
+      "median_lakh": 7.4,
+      "min_year": 2006,
+      "max_year": 2008
+    },
+    "Daihatsu||Tanto": {
+      "count": 14,
+      "median_lakh": 10.5,
+      "min_year": 2012,
+      "max_year": 2018
+    },
+    "Daihatsu||Terios Kid": {
+      "count": 25,
+      "median_lakh": 8.5,
+      "min_year": 1998,
+      "max_year": 2017
+    },
+    "Daihatsu||Wake": {
+      "count": 4,
+      "median_lakh": 13.25,
+      "min_year": 2015,
+      "max_year": 2015
+    },
+    "FAW||Carrier": {
+      "count": 10,
+      "median_lakh": 5.1,
+      "min_year": 2014,
+      "max_year": 2018
+    },
+    "FAW||Other": {
+      "count": 6,
+      "median_lakh": 4.5,
+      "min_year": 1992,
+      "max_year": 2018
+    },
+    "FAW||Sirius": {
+      "count": 5,
+      "median_lakh": 3.7,
+      "min_year": 2013,
+      "max_year": 2018
+    },
+    "FAW||V2": {
+      "count": 19,
+      "median_lakh": 9.75,
+      "min_year": 2016,
+      "max_year": 2018
+    },
+    "FAW||X-PV": {
+      "count": 25,
+      "median_lakh": 7.2,
+      "min_year": 2010,
+      "max_year": 2018
+    },
+    "Honda||Accord": {
+      "count": 115,
+      "median_lakh": 7.2,
+      "min_year": 1974,
+      "max_year": 2018
+    },
+    "Honda||Acty": {
+      "count": 37,
+      "median_lakh": 7.7,
+      "min_year": 1998,
+      "max_year": 2018
+    },
+    "Honda||Acura": {
+      "count": 1,
+      "median_lakh": 1.7,
+      "min_year": 1993,
+      "max_year": 1993
+    },
+    "Honda||Airwave": {
+      "count": 11,
+      "median_lakh": 11.6,
+      "min_year": 2006,
+      "max_year": 2013
+    },
+    "Honda||BR-V": {
+      "count": 34,
+      "median_lakh": 23.0,
+      "min_year": 1995,
+      "max_year": 2018
+    },
+    "Honda||Beat": {
+      "count": 1,
+      "median_lakh": 4.3,
+      "min_year": 2006,
+      "max_year": 2006
+    },
+    "Honda||CR-V": {
+      "count": 4,
+      "median_lakh": 13.25,
+      "min_year": 1996,
+      "max_year": 2018
+    },
+    "Honda||CR-Z": {
+      "count": 7,
+      "median_lakh": 15.75,
+      "min_year": 2003,
+      "max_year": 2012
+    },
+    "Honda||City Aspire": {
+      "count": 117,
+      "median_lakh": 15.5,
+      "min_year": 1984,
+      "max_year": 2018
+    },
+    "Honda||City IDSI": {
+      "count": 309,
+      "median_lakh": 7.7,
+      "min_year": 1990,
+      "max_year": 2018
+    },
+    "Honda||City IVTEC": {
+      "count": 365,
+      "median_lakh": 13.5,
+      "min_year": 1997,
+      "max_year": 2018
+    },
+    "Honda||City Vario": {
+      "count": 87,
+      "median_lakh": 8.3,
+      "min_year": 1997,
+      "max_year": 2018
+    },
+    "Honda||Civic EXi": {
+      "count": 445,
+      "median_lakh": 5.3,
+      "min_year": 1983,
+      "max_year": 2014
+    },
+    "Honda||Civic Hybrid": {
+      "count": 24,
+      "median_lakh": 5.6,
+      "min_year": 1984,
+      "max_year": 2018
+    },
+    "Honda||Civic Prosmetic": {
+      "count": 256,
+      "median_lakh": 9.45,
+      "min_year": 1984,
+      "max_year": 2018
+    },
+    "Honda||Civic VTi": {
+      "count": 218,
+      "median_lakh": 6.65,
+      "min_year": 1984,
+      "max_year": 2018
+    },
+    "Honda||Civic VTi Oriel": {
+      "count": 124,
+      "median_lakh": 10.05,
+      "min_year": 1999,
+      "max_year": 2018
+    },
+    "Honda||Civic VTi Oriel Prosmatec": {
+      "count": 397,
+      "median_lakh": 13.75,
+      "min_year": 2000,
+      "max_year": 2018
+    },
+    "Honda||Cross Road": {
+      "count": 4,
+      "median_lakh": 13.0,
+      "min_year": 2007,
+      "max_year": 2018
+    },
+    "Honda||Fit": {
+      "count": 39,
+      "median_lakh": 17.25,
+      "min_year": 2011,
+      "max_year": 2020
+    },
+    "Honda||Freed": {
+      "count": 30,
+      "median_lakh": 18.25,
+      "min_year": 2007,
+      "max_year": 2018
+    },
+    "Honda||Grace Hybrid": {
+      "count": 21,
+      "median_lakh": 24.25,
+      "min_year": 2001,
+      "max_year": 2018
+    },
+    "Honda||HR-V": {
+      "count": 1,
+      "median_lakh": 26.45,
+      "min_year": 2015,
+      "max_year": 2015
+    },
+    "Honda||Insight": {
+      "count": 9,
+      "median_lakh": 14.9,
+      "min_year": 2010,
+      "max_year": 2014
+    },
+    "Honda||Jade Hybrid": {
+      "count": 2,
+      "median_lakh": 16.5,
+      "min_year": 2015,
+      "max_year": 2017
+    },
+    "Honda||Life": {
+      "count": 17,
+      "median_lakh": 7.5,
+      "min_year": 2002,
+      "max_year": 2018
+    },
+    "Honda||N Box": {
+      "count": 31,
+      "median_lakh": 11.5,
+      "min_year": 2012,
+      "max_year": 2018
+    },
+    "Honda||N One": {
+      "count": 12,
+      "median_lakh": 11.88,
+      "min_year": 2013,
+      "max_year": 2018
+    },
+    "Honda||N Wgn": {
+      "count": 34,
+      "median_lakh": 12.77,
+      "min_year": 2013,
+      "max_year": 2018
+    },
+    "Honda||Other": {
+      "count": 141,
+      "median_lakh": 5.0,
+      "min_year": 1981,
+      "max_year": 2018
+    },
+    "Honda||S660": {
+      "count": 3,
+      "median_lakh": 4.0,
+      "min_year": 1992,
+      "max_year": 2016
+    },
+    "Honda||Spike": {
+      "count": 7,
+      "median_lakh": 17.25,
+      "min_year": 2011,
+      "max_year": 2018
+    },
+    "Honda||Stream": {
+      "count": 2,
+      "median_lakh": 12.75,
+      "min_year": 2012,
+      "max_year": 2012
+    },
+    "Honda||Thats": {
+      "count": 1,
+      "median_lakh": 7.7,
+      "min_year": 2007,
+      "max_year": 2007
+    },
+    "Honda||Vamos": {
+      "count": 10,
+      "median_lakh": 9.25,
+      "min_year": 2009,
+      "max_year": 2018
+    },
+    "Honda||Vezel": {
+      "count": 103,
+      "median_lakh": 30.5,
+      "min_year": 2013,
+      "max_year": 2018
+    },
+    "Honda||Zest": {
+      "count": 2,
+      "median_lakh": 7.0,
+      "min_year": 2005,
+      "max_year": 2011
+    },
+    "Honda||Zest Spark": {
+      "count": 4,
+      "median_lakh": 7.35,
+      "min_year": 2010,
+      "max_year": 2018
+    },
+    "Hyundai||Accent": {
+      "count": 5,
+      "median_lakh": 2.6,
+      "min_year": 1984,
+      "max_year": 2003
+    },
+    "Hyundai||Elantra": {
+      "count": 1,
+      "median_lakh": 5.0,
+      "min_year": 2017,
+      "max_year": 2017
+    },
+    "Hyundai||Excel": {
+      "count": 25,
+      "median_lakh": 2.3,
+      "min_year": 1993,
+      "max_year": 2005
+    },
+    "Hyundai||Other": {
+      "count": 16,
+      "median_lakh": 2.1,
+      "min_year": 1992,
+      "max_year": 2018
+    },
+    "Hyundai||Santro": {
+      "count": 185,
+      "median_lakh": 4.25,
+      "min_year": 2000,
+      "max_year": 2018
+    },
+    "Hyundai||Shehzore": {
+      "count": 1,
+      "median_lakh": 1.25,
+      "min_year": 2018,
+      "max_year": 2018
+    },
+    "Hyundai||Sonata": {
+      "count": 2,
+      "median_lakh": 4.4,
+      "min_year": 2006,
+      "max_year": 2018
+    },
+    "KIA||Classic": {
+      "count": 41,
+      "median_lakh": 2.65,
+      "min_year": 1991,
+      "max_year": 2009
+    },
+    "KIA||Other": {
+      "count": 6,
+      "median_lakh": 4.14,
+      "min_year": 1996,
+      "max_year": 2017
+    },
+    "KIA||Pride": {
+      "count": 24,
+      "median_lakh": 1.5,
+      "min_year": 1989,
+      "max_year": 1999
+    },
+    "KIA||Spectra": {
+      "count": 25,
+      "median_lakh": 3.1,
+      "min_year": 2001,
+      "max_year": 2018
+    },
+    "KIA||Sportage": {
+      "count": 24,
+      "median_lakh": 7.0,
+      "min_year": 1996,
+      "max_year": 2018
+    },
+    "Land Rover||Other": {
+      "count": 1,
+      "median_lakh": 2.28,
+      "min_year": 2015,
+      "max_year": 2015
+    },
+    "Lexus||CT200h": {
+      "count": 5,
+      "median_lakh": 23.25,
+      "min_year": 2010,
+      "max_year": 2011
+    },
+    "Lexus||Gx Series": {
+      "count": 2,
+      "median_lakh": 5.25,
+      "min_year": 2012,
+      "max_year": 2017
+    },
+    "Lexus||Is Series": {
+      "count": 1,
+      "median_lakh": 8.9,
+      "min_year": 2007,
+      "max_year": 2007
+    },
+    "Lexus||LX Series": {
+      "count": 1,
+      "median_lakh": 170.0,
+      "min_year": 2010,
+      "max_year": 2010
+    },
+    "Lexus||Other": {
+      "count": 3,
+      "median_lakh": 14.5,
+      "min_year": 2002,
+      "max_year": 2015
+    },
+    "Lexus||RX Series": {
+      "count": 8,
+      "median_lakh": 45.62,
+      "min_year": 1998,
+      "max_year": 2017
+    },
+    "Mazda||323": {
+      "count": 12,
+      "median_lakh": 1.7,
+      "min_year": 1980,
+      "max_year": 2013
+    },
+    "Mazda||626": {
+      "count": 4,
+      "median_lakh": 2.7,
+      "min_year": 1982,
+      "max_year": 2012
+    },
+    "Mazda||808": {
+      "count": 1,
+      "median_lakh": 1.5,
+      "min_year": 1977,
+      "max_year": 1977
+    },
+    "Mazda||929": {
+      "count": 3,
+      "median_lakh": 1.85,
+      "min_year": 1982,
+      "max_year": 1986
+    },
+    "Mazda||Axela": {
+      "count": 2,
+      "median_lakh": 7.0,
+      "min_year": 2007,
+      "max_year": 2015
+    },
+    "Mazda||Azwagon": {
+      "count": 3,
+      "median_lakh": 8.0,
+      "min_year": 2007,
+      "max_year": 2012
+    },
+    "Mazda||B2200": {
+      "count": 1,
+      "median_lakh": 6.0,
+      "min_year": 1993,
+      "max_year": 1993
+    },
+    "Mazda||Carol": {
+      "count": 11,
+      "median_lakh": 8.2,
+      "min_year": 2006,
+      "max_year": 2018
+    },
+    "Mazda||Carol Eco": {
+      "count": 7,
+      "median_lakh": 11.7,
+      "min_year": 2010,
+      "max_year": 2016
+    },
+    "Mazda||Demio": {
+      "count": 1,
+      "median_lakh": 8.12,
+      "min_year": 2007,
+      "max_year": 2007
+    },
+    "Mazda||Familia Van": {
+      "count": 1,
+      "median_lakh": 8.35,
+      "min_year": 2007,
+      "max_year": 2007
+    },
+    "Mazda||Flair": {
+      "count": 7,
+      "median_lakh": 11.5,
+      "min_year": 2013,
+      "max_year": 2016
+    },
+    "Mazda||Flair Wagon": {
+      "count": 3,
+      "median_lakh": 9.9,
+      "min_year": 2012,
+      "max_year": 2014
+    },
+    "Mazda||Luce": {
+      "count": 1,
+      "median_lakh": 1.0,
+      "min_year": 1970,
+      "max_year": 1970
+    },
+    "Mazda||Other": {
+      "count": 7,
+      "median_lakh": 8.1,
+      "min_year": 1976,
+      "max_year": 2014
+    },
+    "Mazda||RX8": {
+      "count": 10,
+      "median_lakh": 10.5,
+      "min_year": 2003,
+      "max_year": 2016
+    },
+    "Mazda||Scrum": {
+      "count": 16,
+      "median_lakh": 8.8,
+      "min_year": 2009,
+      "max_year": 2018
+    },
+    "Mazda||Scrum Wagon": {
+      "count": 3,
+      "median_lakh": 9.1,
+      "min_year": 2008,
+      "max_year": 2014
+    },
+    "Mercedes||200 D": {
+      "count": 7,
+      "median_lakh": 4.5,
+      "min_year": 1969,
+      "max_year": 1983
+    },
+    "Mercedes||240 Gd": {
+      "count": 2,
+      "median_lakh": 8.9,
+      "min_year": 1984,
+      "max_year": 1991
+    },
+    "Mercedes||250 D": {
+      "count": 2,
+      "median_lakh": 4.62,
+      "min_year": 1982,
+      "max_year": 1997
+    },
+    "Mercedes||A Class": {
+      "count": 1,
+      "median_lakh": 10.0,
+      "min_year": 2018,
+      "max_year": 2018
+    },
+    "Mercedes||C Class": {
+      "count": 29,
+      "median_lakh": 16.0,
+      "min_year": 1994,
+      "max_year": 2017
+    },
+    "Mercedes||CLK Class": {
+      "count": 2,
+      "median_lakh": 40.5,
+      "min_year": 2006,
+      "max_year": 2009
+    },
+    "Mercedes||D Series": {
+      "count": 1,
+      "median_lakh": 7.0,
+      "min_year": 1986,
+      "max_year": 1986
+    },
+    "Mercedes||E Class": {
+      "count": 24,
+      "median_lakh": 20.85,
+      "min_year": 1980,
+      "max_year": 2016
+    },
+    "Mercedes||Other": {
+      "count": 7,
+      "median_lakh": 5.5,
+      "min_year": 1991,
+      "max_year": 2008
+    },
+    "Mercedes||S Class": {
+      "count": 6,
+      "median_lakh": 16.12,
+      "min_year": 1962,
+      "max_year": 2006
+    },
+    "Mercedes||Smart": {
+      "count": 2,
+      "median_lakh": 12.12,
+      "min_year": 2002,
+      "max_year": 2015
+    },
+    "Mitsubishi||Carisma": {
+      "count": 1,
+      "median_lakh": 13.0,
+      "min_year": 1994,
+      "max_year": 1994
+    },
+    "Mitsubishi||Colt": {
+      "count": 1,
+      "median_lakh": 8.75,
+      "min_year": 2006,
+      "max_year": 2006
+    },
+    "Mitsubishi||EK Custom": {
+      "count": 10,
+      "median_lakh": 10.35,
+      "min_year": 1987,
+      "max_year": 2017
+    },
+    "Mitsubishi||EK Space Custom": {
+      "count": 8,
+      "median_lakh": 11.7,
+      "min_year": 2014,
+      "max_year": 2015
+    },
+    "Mitsubishi||Ek Sport": {
+      "count": 3,
+      "median_lakh": 7.47,
+      "min_year": 1990,
+      "max_year": 2012
+    },
+    "Mitsubishi||Ek Wagon": {
+      "count": 47,
+      "median_lakh": 9.5,
+      "min_year": 2006,
+      "max_year": 2018
+    },
+    "Mitsubishi||Galant": {
+      "count": 15,
+      "median_lakh": 3.5,
+      "min_year": 1988,
+      "max_year": 2011
+    },
+    "Mitsubishi||I": {
+      "count": 9,
+      "median_lakh": 6.65,
+      "min_year": 1990,
+      "max_year": 2016
+    },
+    "Mitsubishi||I Mivec": {
+      "count": 2,
+      "median_lakh": 7.62,
+      "min_year": 2016,
+      "max_year": 2016
+    },
+    "Mitsubishi||L200": {
+      "count": 1,
+      "median_lakh": 11.0,
+      "min_year": 2006,
+      "max_year": 2006
+    },
+    "Mitsubishi||L300": {
+      "count": 1,
+      "median_lakh": 2.4,
+      "min_year": 2004,
+      "max_year": 2004
+    },
+    "Mitsubishi||Lancer": {
+      "count": 126,
+      "median_lakh": 3.2,
+      "min_year": 1980,
+      "max_year": 2018
+    },
+    "Mitsubishi||Lancer Evolution": {
+      "count": 4,
+      "median_lakh": 1.55,
+      "min_year": 1986,
+      "max_year": 1991
+    },
+    "Mitsubishi||Minica": {
+      "count": 12,
+      "median_lakh": 5.58,
+      "min_year": 2007,
+      "max_year": 2013
+    },
+    "Mitsubishi||Minicab Bravo": {
+      "count": 23,
+      "median_lakh": 7.55,
+      "min_year": 2010,
+      "max_year": 2017
+    },
+    "Mitsubishi||Mirage": {
+      "count": 29,
+      "median_lakh": 11.5,
+      "min_year": 2012,
+      "max_year": 2018
+    },
+    "Mitsubishi||Other": {
+      "count": 12,
+      "median_lakh": 7.5,
+      "min_year": 1982,
+      "max_year": 2018
+    },
+    "Mitsubishi||Pajero": {
+      "count": 49,
+      "median_lakh": 10.5,
+      "min_year": 1985,
+      "max_year": 2013
+    },
+    "Mitsubishi||Pajero Mini": {
+      "count": 47,
+      "median_lakh": 5.1,
+      "min_year": 1992,
+      "max_year": 2016
+    },
+    "Mitsubishi||Rvr": {
+      "count": 3,
+      "median_lakh": 5.0,
+      "min_year": 2013,
+      "max_year": 2017
+    },
+    "Mitsubishi||Shogun": {
+      "count": 1,
+      "median_lakh": 12.7,
+      "min_year": 1997,
+      "max_year": 1997
+    },
+    "Mitsubishi||Toppo": {
+      "count": 2,
+      "median_lakh": 8.18,
+      "min_year": 2011,
+      "max_year": 2015
+    },
+    "Nissan||120 Y": {
+      "count": 20,
+      "median_lakh": 1.5,
+      "min_year": 1974,
+      "max_year": 2018
+    },
+    "Nissan||350Z": {
+      "count": 3,
+      "median_lakh": 7.0,
+      "min_year": 2005,
+      "max_year": 2018
+    },
+    "Nissan||AD Van": {
+      "count": 22,
+      "median_lakh": 7.5,
+      "min_year": 2006,
+      "max_year": 2013
+    },
+    "Nissan||Blue Bird": {
+      "count": 3,
+      "median_lakh": 8.5,
+      "min_year": 1969,
+      "max_year": 2012
+    },
+    "Nissan||Bluebird Sylphy": {
+      "count": 4,
+      "median_lakh": 12.3,
+      "min_year": 2001,
+      "max_year": 2007
+    },
+    "Nissan||Clipper": {
+      "count": 111,
+      "median_lakh": 7.6,
+      "min_year": 1992,
+      "max_year": 2018
+    },
+    "Nissan||Dayz": {
+      "count": 123,
+      "median_lakh": 12.0,
+      "min_year": 2013,
+      "max_year": 2018
+    },
+    "Nissan||Dayz Highway Star": {
+      "count": 63,
+      "median_lakh": 12.5,
+      "min_year": 2013,
+      "max_year": 2018
+    },
+    "Nissan||Figaro": {
+      "count": 2,
+      "median_lakh": 2.65,
+      "min_year": 1992,
+      "max_year": 1993
+    },
+    "Nissan||Infinity": {
+      "count": 1,
+      "median_lakh": 4.0,
+      "min_year": 2012,
+      "max_year": 2012
+    },
+    "Nissan||Juke": {
+      "count": 17,
+      "median_lakh": 16.25,
+      "min_year": 2010,
+      "max_year": 2018
+    },
+    "Nissan||Kix": {
+      "count": 3,
+      "median_lakh": 9.0,
+      "min_year": 2011,
+      "max_year": 2017
+    },
+    "Nissan||March": {
+      "count": 19,
+      "median_lakh": 5.0,
+      "min_year": 1986,
+      "max_year": 2008
+    },
+    "Nissan||Moco": {
+      "count": 30,
+      "median_lakh": 10.72,
+      "min_year": 2007,
+      "max_year": 2018
+    },
+    "Nissan||Murrano": {
+      "count": 1,
+      "median_lakh": 20.0,
+      "min_year": 2005,
+      "max_year": 2005
+    },
+    "Nissan||Note": {
+      "count": 6,
+      "median_lakh": 16.12,
+      "min_year": 2007,
+      "max_year": 2017
+    },
+    "Nissan||Other": {
+      "count": 20,
+      "median_lakh": 2.7,
+      "min_year": 1969,
+      "max_year": 2014
+    },
+    "Nissan||Otti": {
+      "count": 5,
+      "median_lakh": 8.0,
+      "min_year": 2006,
+      "max_year": 2013
+    },
+    "Nissan||Patrol": {
+      "count": 7,
+      "median_lakh": 2.6,
+      "min_year": 1984,
+      "max_year": 2014
+    },
+    "Nissan||Pickup": {
+      "count": 3,
+      "median_lakh": 11.5,
+      "min_year": 1983,
+      "max_year": 2008
+    },
+    "Nissan||Pino": {
+      "count": 6,
+      "median_lakh": 7.17,
+      "min_year": 2007,
+      "max_year": 2013
+    },
+    "Nissan||President": {
+      "count": 2,
+      "median_lakh": 25.25,
+      "min_year": 1998,
+      "max_year": 2017
+    },
+    "Nissan||Pulsar": {
+      "count": 3,
+      "median_lakh": 3.0,
+      "min_year": 1984,
+      "max_year": 1993
+    },
+    "Nissan||Qashqai": {
+      "count": 1,
+      "median_lakh": 18.0,
+      "min_year": 2009,
+      "max_year": 2009
+    },
+    "Nissan||Roox": {
+      "count": 16,
+      "median_lakh": 11.43,
+      "min_year": 2013,
+      "max_year": 2016
+    },
+    "Nissan||Safari": {
+      "count": 1,
+      "median_lakh": 12.0,
+      "min_year": 1991,
+      "max_year": 1991
+    },
+    "Nissan||Sunny": {
+      "count": 175,
+      "median_lakh": 2.74,
+      "min_year": 1970,
+      "max_year": 2014
+    },
+    "Nissan||Sylphy": {
+      "count": 1,
+      "median_lakh": 12.5,
+      "min_year": 2012,
+      "max_year": 2012
+    },
+    "Nissan||Tiida": {
+      "count": 10,
+      "median_lakh": 8.5,
+      "min_year": 2005,
+      "max_year": 2014
+    },
+    "Nissan||Vanette": {
+      "count": 2,
+      "median_lakh": 13.88,
+      "min_year": 2006,
+      "max_year": 2006
+    },
+    "Nissan||Wingroad": {
+      "count": 11,
+      "median_lakh": 9.2,
+      "min_year": 1990,
+      "max_year": 2012
+    },
+    "Nissan||X Trail": {
+      "count": 3,
+      "median_lakh": 15.5,
+      "min_year": 2006,
+      "max_year": 2018
+    },
+    "Other Brands||Other": {
+      "count": 155,
+      "median_lakh": 4.3,
+      "min_year": 1951,
+      "max_year": 2018
+    },
+    "Other Brands||cars-other-23": {
+      "count": 1,
+      "median_lakh": 0.7,
+      "min_year": 1979,
+      "max_year": 1979
+    },
+    "Other Brands||cars-other-37": {
+      "count": 1,
+      "median_lakh": 0.85,
+      "min_year": 1975,
+      "max_year": 1975
+    },
+    "Other Brands||cars-other-5": {
+      "count": 1,
+      "median_lakh": 1.1,
+      "min_year": 1986,
+      "max_year": 1986
+    },
+    "Other Brands||cars-other-7": {
+      "count": 1,
+      "median_lakh": 3.5,
+      "min_year": 2008,
+      "max_year": 2008
+    },
+    "Porsche||Cayenne": {
+      "count": 2,
+      "median_lakh": 25.0,
+      "min_year": 2004,
+      "max_year": 2005
+    },
+    "Range Rover||Hse 4.6": {
+      "count": 1,
+      "median_lakh": 47.0,
+      "min_year": 2008,
+      "max_year": 2008
+    },
+    "Range Rover||Other": {
+      "count": 2,
+      "median_lakh": 7.0,
+      "min_year": 2014,
+      "max_year": 2018
+    },
+    "Range Rover||Sport": {
+      "count": 2,
+      "median_lakh": 95.0,
+      "min_year": 2007,
+      "max_year": 2012
+    },
+    "Range Rover||Vogue": {
+      "count": 1,
+      "median_lakh": 10.0,
+      "min_year": 1993,
+      "max_year": 1993
+    },
+    "Subaru||Other": {
+      "count": 15,
+      "median_lakh": 7.0,
+      "min_year": 1986,
+      "max_year": 2017
+    },
+    "Suzuki||APV": {
+      "count": 22,
+      "median_lakh": 6.95,
+      "min_year": 2003,
+      "max_year": 2018
+    },
+    "Suzuki||Alto": {
+      "count": 1505,
+      "median_lakh": 4.8,
+      "min_year": 1974,
+      "max_year": 2018
+    },
+    "Suzuki||Alto Lapin": {
+      "count": 22,
+      "median_lakh": 9.38,
+      "min_year": 2001,
+      "max_year": 2018
+    },
+    "Suzuki||Baleno": {
+      "count": 186,
+      "median_lakh": 4.5,
+      "min_year": 1994,
+      "max_year": 2018
+    },
+    "Suzuki||Bolan": {
+      "count": 636,
+      "median_lakh": 4.2,
+      "min_year": 1980,
+      "max_year": 2018
+    },
+    "Suzuki||Cappuccino": {
+      "count": 1,
+      "median_lakh": 7.5,
+      "min_year": 1992,
+      "max_year": 1992
+    },
+    "Suzuki||Carry": {
+      "count": 53,
+      "median_lakh": 3.0,
+      "min_year": 1925,
+      "max_year": 2018
+    },
+    "Suzuki||Cervo": {
+      "count": 6,
+      "median_lakh": 6.4,
+      "min_year": 2001,
+      "max_year": 2010
+    },
+    "Suzuki||Ciaz": {
+      "count": 7,
+      "median_lakh": 18.8,
+      "min_year": 2017,
+      "max_year": 2018
+    },
+    "Suzuki||Cultus VX": {
+      "count": 111,
+      "median_lakh": 4.7,
+      "min_year": 1993,
+      "max_year": 2018
+    },
+    "Suzuki||Cultus VXL": {
+      "count": 322,
+      "median_lakh": 5.95,
+      "min_year": 2001,
+      "max_year": 2018
+    },
+    "Suzuki||Cultus VXR": {
+      "count": 1585,
+      "median_lakh": 5.9,
+      "min_year": 1989,
+      "max_year": 2018
+    },
+    "Suzuki||Escudo": {
+      "count": 2,
+      "median_lakh": 10.64,
+      "min_year": 2006,
+      "max_year": 2009
+    },
+    "Suzuki||Every": {
+      "count": 206,
+      "median_lakh": 9.18,
+      "min_year": 2000,
+      "max_year": 2018
+    },
+    "Suzuki||Every Wagon": {
+      "count": 64,
+      "median_lakh": 10.62,
+      "min_year": 2005,
+      "max_year": 2018
+    },
+    "Suzuki||FX": {
+      "count": 306,
+      "median_lakh": 1.15,
+      "min_year": 1982,
+      "max_year": 2018
+    },
+    "Suzuki||Hustler": {
+      "count": 49,
+      "median_lakh": 12.25,
+      "min_year": 1985,
+      "max_year": 2018
+    },
+    "Suzuki||Ignis": {
+      "count": 2,
+      "median_lakh": 8.75,
+      "min_year": 2010,
+      "max_year": 2016
+    },
+    "Suzuki||Jimny": {
+      "count": 27,
+      "median_lakh": 11.3,
+      "min_year": 1990,
+      "max_year": 2018
+    },
+    "Suzuki||Jimny Sierra": {
+      "count": 4,
+      "median_lakh": 10.15,
+      "min_year": 1988,
+      "max_year": 2004
+    },
+    "Suzuki||Kei": {
+      "count": 18,
+      "median_lakh": 6.58,
+      "min_year": 1982,
+      "max_year": 2018
+    },
+    "Suzuki||Khyber": {
+      "count": 609,
+      "median_lakh": 2.2,
+      "min_year": 1972,
+      "max_year": 2018
+    },
+    "Suzuki||Kizashi": {
+      "count": 4,
+      "median_lakh": 2.77,
+      "min_year": 1990,
+      "max_year": 2004
+    },
+    "Suzuki||Liana": {
+      "count": 182,
+      "median_lakh": 5.5,
+      "min_year": 2003,
+      "max_year": 2017
+    },
+    "Suzuki||MR Wagon": {
+      "count": 10,
+      "median_lakh": 8.35,
+      "min_year": 2004,
+      "max_year": 2017
+    },
+    "Suzuki||Margalla": {
+      "count": 253,
+      "median_lakh": 3.0,
+      "min_year": 1990,
+      "max_year": 2018
+    },
+    "Suzuki||Mega Carry Xtra": {
+      "count": 1,
+      "median_lakh": 3.0,
+      "min_year": 2006,
+      "max_year": 2006
+    },
+    "Suzuki||Mehran VX": {
+      "count": 897,
+      "median_lakh": 2.95,
+      "min_year": 1984,
+      "max_year": 2018
+    },
+    "Suzuki||Mehran VXR": {
+      "count": 715,
+      "median_lakh": 3.7,
+      "min_year": 1989,
+      "max_year": 2018
+    },
+    "Suzuki||Other": {
+      "count": 158,
+      "median_lakh": 4.01,
+      "min_year": 1976,
+      "max_year": 2018
+    },
+    "Suzuki||Palette": {
+      "count": 4,
+      "median_lakh": 4.88,
+      "min_year": 1993,
+      "max_year": 2012
+    },
+    "Suzuki||Palette Sw": {
+      "count": 1,
+      "median_lakh": 2.9,
+      "min_year": 2007,
+      "max_year": 2007
+    },
+    "Suzuki||Potohar": {
+      "count": 9,
+      "median_lakh": 5.2,
+      "min_year": 1983,
+      "max_year": 2005
+    },
+    "Suzuki||Ravi": {
+      "count": 19,
+      "median_lakh": 4.9,
+      "min_year": 1981,
+      "max_year": 2018
+    },
+    "Suzuki||Solio": {
+      "count": 1,
+      "median_lakh": 2.1,
+      "min_year": 1986,
+      "max_year": 1986
+    },
+    "Suzuki||Spacia": {
+      "count": 10,
+      "median_lakh": 11.45,
+      "min_year": 1998,
+      "max_year": 2016
+    },
+    "Suzuki||Swift": {
+      "count": 289,
+      "median_lakh": 9.65,
+      "min_year": 1985,
+      "max_year": 2018
+    },
+    "Suzuki||Sx4": {
+      "count": 1,
+      "median_lakh": 2.2,
+      "min_year": 2017,
+      "max_year": 2017
+    },
+    "Suzuki||Vitara": {
+      "count": 12,
+      "median_lakh": 12.72,
+      "min_year": 1990,
+      "max_year": 2018
+    },
+    "Suzuki||Wagon R": {
+      "count": 296,
+      "median_lakh": 11.5,
+      "min_year": 1997,
+      "max_year": 2018
+    },
+    "Suzuki||Wagon R Stingray": {
+      "count": 15,
+      "median_lakh": 12.3,
+      "min_year": 2007,
+      "max_year": 2018
+    },
+    "Suzuki||cars-suzuki-86": {
+      "count": 1,
+      "median_lakh": 10.0,
+      "min_year": 2017,
+      "max_year": 2017
+    },
+    "Toyota||86": {
+      "count": 90,
+      "median_lakh": 2.9,
+      "min_year": 1973,
+      "max_year": 2019
+    },
+    "Toyota||Allion": {
+      "count": 13,
+      "median_lakh": 16.0,
+      "min_year": 1974,
+      "max_year": 2018
+    },
+    "Toyota||Alphard Hybrid": {
+      "count": 3,
+      "median_lakh": 15.75,
+      "min_year": 1993,
+      "max_year": 2015
+    },
+    "Toyota||Aqua": {
+      "count": 257,
+      "median_lakh": 19.75,
+      "min_year": 2012,
+      "max_year": 2018
+    },
+    "Toyota||Auris": {
+      "count": 1,
+      "median_lakh": 6.2,
+      "min_year": 2003,
+      "max_year": 2003
+    },
+    "Toyota||Avanza": {
+      "count": 2,
+      "median_lakh": 9.88,
+      "min_year": 2011,
+      "max_year": 2017
+    },
+    "Toyota||Aygo": {
+      "count": 7,
+      "median_lakh": 11.5,
+      "min_year": 2005,
+      "max_year": 2015
+    },
+    "Toyota||B B": {
+      "count": 1,
+      "median_lakh": 10.6,
+      "min_year": 2002,
+      "max_year": 2002
+    },
+    "Toyota||Belta": {
+      "count": 49,
+      "median_lakh": 10.15,
+      "min_year": 2006,
+      "max_year": 2018
+    },
+    "Toyota||C-HR": {
+      "count": 4,
+      "median_lakh": 30.5,
+      "min_year": 2000,
+      "max_year": 2017
+    },
+    "Toyota||Cami": {
+      "count": 5,
+      "median_lakh": 10.0,
+      "min_year": 2001,
+      "max_year": 2006
+    },
+    "Toyota||Camry": {
+      "count": 16,
+      "median_lakh": 14.7,
+      "min_year": 2001,
+      "max_year": 2018
+    },
+    "Toyota||Celica": {
+      "count": 2,
+      "median_lakh": 1.65,
+      "min_year": 1974,
+      "max_year": 1980
+    },
+    "Toyota||Coaster": {
+      "count": 1,
+      "median_lakh": 5.5,
+      "min_year": 2018,
+      "max_year": 2018
+    },
+    "Toyota||Corolla 2.0 D": {
+      "count": 72,
+      "median_lakh": 7.45,
+      "min_year": 1974,
+      "max_year": 2018
+    },
+    "Toyota||Corolla Altis": {
+      "count": 309,
+      "median_lakh": 18.2,
+      "min_year": 1971,
+      "max_year": 2018
+    },
+    "Toyota||Corolla Assista": {
+      "count": 19,
+      "median_lakh": 11.8,
+      "min_year": 2000,
+      "max_year": 2012
+    },
+    "Toyota||Corolla Axio": {
+      "count": 59,
+      "median_lakh": 18.5,
+      "min_year": 1974,
+      "max_year": 2018
+    },
+    "Toyota||Corolla Fielder": {
+      "count": 44,
+      "median_lakh": 20.0,
+      "min_year": 1995,
+      "max_year": 2018
+    },
+    "Toyota||Corolla GLI": {
+      "count": 946,
+      "median_lakh": 15.0,
+      "min_year": 1915,
+      "max_year": 2018
+    },
+    "Toyota||Corolla XE": {
+      "count": 183,
+      "median_lakh": 6.6,
+      "min_year": 1972,
+      "max_year": 2018
+    },
+    "Toyota||Corolla XLI": {
+      "count": 456,
+      "median_lakh": 11.65,
+      "min_year": 1974,
+      "max_year": 2018
+    },
+    "Toyota||Corona": {
+      "count": 23,
+      "median_lakh": 2.75,
+      "min_year": 1967,
+      "max_year": 2018
+    },
+    "Toyota||Cressida": {
+      "count": 5,
+      "median_lakh": 3.5,
+      "min_year": 1979,
+      "max_year": 2013
+    },
+    "Toyota||Crown": {
+      "count": 7,
+      "median_lakh": 10.0,
+      "min_year": 1979,
+      "max_year": 1999
+    },
+    "Toyota||Duet": {
+      "count": 21,
+      "median_lakh": 5.25,
+      "min_year": 1998,
+      "max_year": 2014
+    },
+    "Toyota||Echo": {
+      "count": 2,
+      "median_lakh": 9.85,
+      "min_year": 2014,
+      "max_year": 2018
+    },
+    "Toyota||Estima": {
+      "count": 6,
+      "median_lakh": 10.43,
+      "min_year": 1993,
+      "max_year": 2010
+    },
+    "Toyota||Fj Cruiser": {
+      "count": 5,
+      "median_lakh": 6.0,
+      "min_year": 1971,
+      "max_year": 2018
+    },
+    "Toyota||Fortuner": {
+      "count": 19,
+      "median_lakh": 45.0,
+      "min_year": 2011,
+      "max_year": 2018
+    },
+    "Toyota||Harrier": {
+      "count": 7,
+      "median_lakh": 22.0,
+      "min_year": 2002,
+      "max_year": 2012
+    },
+    "Toyota||Hiace": {
+      "count": 3,
+      "median_lakh": 8.0,
+      "min_year": 2010,
+      "max_year": 2017
+    },
+    "Toyota||Hilux": {
+      "count": 139,
+      "median_lakh": 32.7,
+      "min_year": 1984,
+      "max_year": 2018
+    },
+    "Toyota||ISIS": {
+      "count": 2,
+      "median_lakh": 16.95,
+      "min_year": 2007,
+      "max_year": 2012
+    },
+    "Toyota||IST": {
+      "count": 9,
+      "median_lakh": 8.55,
+      "min_year": 2003,
+      "max_year": 2013
+    },
+    "Toyota||Land Cruiser": {
+      "count": 93,
+      "median_lakh": 24.0,
+      "min_year": 1980,
+      "max_year": 2018
+    },
+    "Toyota||Lite Ace": {
+      "count": 2,
+      "median_lakh": 12.38,
+      "min_year": 2007,
+      "max_year": 2009
+    },
+    "Toyota||Lucida": {
+      "count": 1,
+      "median_lakh": 8.0,
+      "min_year": 1984,
+      "max_year": 1984
+    },
+    "Toyota||MR2": {
+      "count": 1,
+      "median_lakh": 95.0,
+      "min_year": 1992,
+      "max_year": 1992
+    },
+    "Toyota||Mark II": {
+      "count": 26,
+      "median_lakh": 11.15,
+      "min_year": 1973,
+      "max_year": 2010
+    },
+    "Toyota||Mark X": {
+      "count": 13,
+      "median_lakh": 18.5,
+      "min_year": 2004,
+      "max_year": 2013
+    },
+    "Toyota||Noah": {
+      "count": 2,
+      "median_lakh": 18.43,
+      "min_year": 1997,
+      "max_year": 2006
+    },
+    "Toyota||Other": {
+      "count": 212,
+      "median_lakh": 7.58,
+      "min_year": 1951,
+      "max_year": 2018
+    },
+    "Toyota||Passo": {
+      "count": 277,
+      "median_lakh": 10.95,
+      "min_year": 2005,
+      "max_year": 2018
+    },
+    "Toyota||Pickup": {
+      "count": 4,
+      "median_lakh": 13.0,
+      "min_year": 1989,
+      "max_year": 2005
+    },
+    "Toyota||Pixis Epoch": {
+      "count": 41,
+      "median_lakh": 11.8,
+      "min_year": 2012,
+      "max_year": 2018
+    },
+    "Toyota||Platz": {
+      "count": 37,
+      "median_lakh": 7.0,
+      "min_year": 1999,
+      "max_year": 2017
+    },
+    "Toyota||Porte": {
+      "count": 2,
+      "median_lakh": 4.75,
+      "min_year": 2008,
+      "max_year": 2017
+    },
+    "Toyota||Prado": {
+      "count": 119,
+      "median_lakh": 46.5,
+      "min_year": 1991,
+      "max_year": 2018
+    },
+    "Toyota||Premio": {
+      "count": 51,
+      "median_lakh": 19.5,
+      "min_year": 2003,
+      "max_year": 2017
+    },
+    "Toyota||Previa": {
+      "count": 1,
+      "median_lakh": 39.0,
+      "min_year": 2003,
+      "max_year": 2003
+    },
+    "Toyota||Prius": {
+      "count": 141,
+      "median_lakh": 18.2,
+      "min_year": 2003,
+      "max_year": 2018
+    },
+    "Toyota||Prius Alpha": {
+      "count": 9,
+      "median_lakh": 26.0,
+      "min_year": 2013,
+      "max_year": 2014
+    },
+    "Toyota||Probox": {
+      "count": 14,
+      "median_lakh": 10.65,
+      "min_year": 2005,
+      "max_year": 2020
+    },
+    "Toyota||Ractis": {
+      "count": 2,
+      "median_lakh": 10.5,
+      "min_year": 2006,
+      "max_year": 2007
+    },
+    "Toyota||Raum": {
+      "count": 1,
+      "median_lakh": 10.5,
+      "min_year": 2008,
+      "max_year": 2008
+    },
+    "Toyota||Rav4": {
+      "count": 2,
+      "median_lakh": 10.9,
+      "min_year": 2003,
+      "max_year": 2017
+    },
+    "Toyota||Rush": {
+      "count": 27,
+      "median_lakh": 16.5,
+      "min_year": 2006,
+      "max_year": 2018
+    },
+    "Toyota||Sera": {
+      "count": 2,
+      "median_lakh": 5.88,
+      "min_year": 1990,
+      "max_year": 1992
+    },
+    "Toyota||Sienta": {
+      "count": 6,
+      "median_lakh": 25.5,
+      "min_year": 2015,
+      "max_year": 2016
+    },
+    "Toyota||Sprinter": {
+      "count": 7,
+      "median_lakh": 2.5,
+      "min_year": 1976,
+      "max_year": 1993
+    },
+    "Toyota||Starlet": {
+      "count": 32,
+      "median_lakh": 1.9,
+      "min_year": 1973,
+      "max_year": 1988
+    },
+    "Toyota||Succeed": {
+      "count": 1,
+      "median_lakh": 19.25,
+      "min_year": 2012,
+      "max_year": 2012
+    },
+    "Toyota||Supra": {
+      "count": 1,
+      "median_lakh": 1.5,
+      "min_year": 1969,
+      "max_year": 1969
+    },
+    "Toyota||Surf": {
+      "count": 34,
+      "median_lakh": 19.9,
+      "min_year": 1990,
+      "max_year": 2014
+    },
+    "Toyota||Town Ace": {
+      "count": 5,
+      "median_lakh": 8.5,
+      "min_year": 1986,
+      "max_year": 2011
+    },
+    "Toyota||Toyo Ace": {
+      "count": 2,
+      "median_lakh": 8.32,
+      "min_year": 2005,
+      "max_year": 2018
+    },
+    "Toyota||Tundra": {
+      "count": 5,
+      "median_lakh": 75.0,
+      "min_year": 2010,
+      "max_year": 2016
+    },
+    "Toyota||Van": {
+      "count": 2,
+      "median_lakh": 14.18,
+      "min_year": 2014,
+      "max_year": 2017
+    },
+    "Toyota||Verossa": {
+      "count": 3,
+      "median_lakh": 12.0,
+      "min_year": 2002,
+      "max_year": 2005
+    },
+    "Toyota||Vitz": {
+      "count": 556,
+      "median_lakh": 10.93,
+      "min_year": 1999,
+      "max_year": 2018
+    },
+    "Toyota||Wish": {
+      "count": 4,
+      "median_lakh": 14.25,
+      "min_year": 1974,
+      "max_year": 2013
+    },
+    "Toyota||Yaris": {
+      "count": 3,
+      "median_lakh": 3.2,
+      "min_year": 2014,
+      "max_year": 2018
+    },
+    "Toyota||iQ": {
+      "count": 7,
+      "median_lakh": 11.0,
+      "min_year": 2007,
+      "max_year": 2015
+    }
+  },
+  "data_stats": {
+    "raw_rows": 20484,
+    "clean_rows": 20484,
+    "missing_kms_rows": 2850
+  },
+  "selected_model": "Multiple LinearRegression (All features, Lab 06)",
+  "model_comparison": [
+    {
+      "model": "Simple LinearRegression (Age only, Lab 05)",
+      "num_features": 1,
+      "mae_lakh": 4.701,
+      "rmse_lakh": 11.317,
+      "r2": 0.1159,
+      "negative_preds": 76
+    },
+    {
+      "model": "Multiple LinearRegression (All features, Lab 06)",
+      "num_features": 380,
+      "mae_lakh": 2.646,
+      "rmse_lakh": 8.647,
+      "r2": 0.4838,
+      "negative_preds": 237
+    }
+  ]
+}
