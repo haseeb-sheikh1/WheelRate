@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>WheelRate — Used Car Price Prediction</title>
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
   <header class="header">
@@ -23,7 +23,6 @@
       <div class="nav-right">
         <button type="button" class="nav-link" id="open-insights-btn">Model Insights</button>
         <button type="button" class="nav-link" id="open-saved-btn">Saved (<span id="saved-count">0</span>)</button>
-        <a href="/docs" target="_blank" rel="noopener noreferrer" class="nav-link">API Docs</a>
       </div>
     </nav>
   </header>
@@ -118,14 +117,23 @@
         <h2 id="result-headline" class="result-headline">Estimated Price: —</h2>
         <p id="result-pkr" class="result-pkr"></p>
 
+        <div class="model-estimate-grid" aria-label="Compare model estimates">
+          <div class="model-estimate">
+            <span class="meta-label">Simple linear regression</span>
+            <strong id="result-simple">—</strong>
+            <span class="estimate-detail">Uses car age</span>
+          </div>
+          <div class="model-estimate model-estimate-primary">
+            <span class="meta-label">Multiple linear regression</span>
+            <strong id="result-multiple">—</strong>
+            <span class="estimate-detail">Uses age, mileage, and car details</span>
+          </div>
+        </div>
+
         <div class="result-meta-grid">
           <div class="meta-pill">
             <span class="meta-label">Estimated range</span>
             <strong id="result-range">—</strong>
-          </div>
-          <div class="meta-pill">
-            <span class="meta-label">Algorithm</span>
-            <strong id="result-baseline">Multiple Linear Regression</strong>
           </div>
           <div class="meta-pill">
             <span class="meta-label">Dataset Reference</span>
@@ -168,6 +176,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=4"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>

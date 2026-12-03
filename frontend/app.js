@@ -34,7 +34,8 @@ const els = {
   resultHeadline: document.getElementById("result-headline"),
   resultPkr: document.getElementById("result-pkr"),
   resultRange: document.getElementById("result-range"),
-  resultBaseline: document.getElementById("result-baseline"),
+  resultSimple: document.getElementById("result-simple"),
+  resultMultiple: document.getElementById("result-multiple"),
   resultMarket: document.getElementById("result-market"),
   saveBtn: document.getElementById("save-prediction-btn"),
   savedCount: document.getElementById("saved-count"),
@@ -447,7 +448,8 @@ function renderResult(data, payload) {
   els.resultHeadline.textContent = `Estimated Price: ${data.predicted_price_lakh.toFixed(2)} Lakh PKR`;
   els.resultPkr.textContent = `PKR ${data.predicted_price_pkr.toLocaleString()}`;
   els.resultRange.textContent = `${data.range_low_lakh.toFixed(2)} – ${data.range_high_lakh.toFixed(2)} Lakh`;
-  els.resultBaseline.textContent = "Multiple linear regression";
+  els.resultSimple.textContent = `${data.baseline_linear_price_lakh.toFixed(2)} Lakh`;
+  els.resultMultiple.textContent = `${data.predicted_price_lakh.toFixed(2)} Lakh`;
 
   if (data.market_stats) {
     els.resultMarket.textContent = `${data.market_stats.count} ads · Med ${data.market_stats.median_lakh}L`;
