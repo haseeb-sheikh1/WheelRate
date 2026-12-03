@@ -33,13 +33,14 @@ python tests/verify_app.py
 
 The checks exercise the real API routes and static UI files, compare dropdown options with the CSV, test valid predictions (including missing mileage), and confirm invalid requests return HTTP 422.
 
-## Free Cloud Deployment
+## Deploy on Vercel Hobby
 
-### Option 1: Hugging Face Spaces (Recommended — Free Docker Space, No Credit Card)
-Uses the included `Dockerfile` (port `7860`, auto-trains on build so `scikit-learn` versions match).
+This project is configured for Vercel's Python/FastAPI runtime. Hobby is Vercel's free plan for personal projects. The Python runtime is currently in beta; the included `.python-version` and pinned requirements keep the deployed model compatible with the saved training artifact.
 
-### Option 2: Render (Free Web Service)
-1. Push this folder to a GitHub repository.
-2. Create a **New Web Service** on Render connected to your repo.
-3. Build command: `pip install -r requirements.txt && python -m ml.train`
-4. Start command: `uvicorn api.main:app --host 0.0.0.0 --port $PORT`
+1. Push the project to a GitHub repository.
+2. In Vercel, choose **Add New → Project** and import that repository.
+3. Select the **Hobby** plan. Do not start a Pro trial or enter a paid plan flow.
+4. Keep the framework preset as **FastAPI**. Leave Build Command and Output Directory at their defaults; `vercel.json` includes the frontend files and trained model files used by the app.
+5. Deploy. Check `/`, `/docs`, `/health`, and submit one prediction on the generated site.
+
+The account and plan screens can vary; if Vercel also asks for a card before enabling Hobby, stop there and do not enter payment details. The generated free deployment is for personal/non-commercial use and is subject to Vercel's Hobby usage limits. Saved estimates stay in each visitor's browser.
